@@ -1,0 +1,316 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GIT Pathology Cases — Oral to Stomach</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa7bb;--accent:#7dd3fc;--accent2:#60a5fa}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:#e6eef8;background:linear-gradient(180deg,#071025 0%, #081426 60%);padding:28px}
+    .container{max-width:1000px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:0;color:var(--muted);font-size:13px}
+    .grid{display:grid;grid-template-columns:1fr;gap:14px}
+    @media(min-width:860px){.grid{grid-template-columns:1fr 1fr}}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);padding:16px;border-radius:12px;position:relative;min-height:160px;display:flex;flex-direction:column}
+    .case-title{font-weight:600;margin-bottom:8px;color:#dff5ff}
+    .case-body{color:var(--muted);line-height:1.4;font-size:14px;margin-bottom:12px;white-space:pre-wrap}
+    .answer{margin-top:auto;padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.02);color:#d6f0ff;display:none}
+    .actions{display:flex;justify-content:flex-end;margin-top:12px}
+    button.show-btn{background:transparent;border:1px solid rgba(125,211,252,0.14);padding:10px 14px;border-radius:10px;color:var(--accent);cursor:pointer;font-weight:600}
+    button.show-btn:hover{background:rgba(125,211,252,0.05)}
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+    .badge{font-size:12px;padding:6px 10px;border-radius:999px;background:rgba(96,165,250,0.08);color:var(--accent2);border:1px solid rgba(96,165,250,0.06)}
+    .controls{display:flex;gap:8px;align-items:center}
+    .note{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>GIT Pathology — Clinical Cases (Oral → Stomach)</h1>
+        <p class="lead">Tap <span class="badge">Show Answer</span> on any case to reveal the answer and brief explanation.</p>
+      </div>
+      <div class="controls">
+        <span class="note">Interactive revision — prepared by</span>
+        <div style="width:10px"></div>
+        <strong style="color:#bfe9ff">Dr. Abdulwahid Hussein</strong>
+      </div>
+    </header><main class="grid">
+
+  <!-- Case 1 -->
+  <article class="card">
+    <div class="case-title">Case 1</div>
+    <div class="case-body">A 55-year-old smoker presents with a white patch on the lateral border of his tongue lasting 3 months. It cannot be scraped off. Biopsy shows hyperkeratosis with epithelial dysplasia.</div>
+    <div class="answer" data-answer>Answer: Leukoplakia — a premalignant keratotic plaque; dysplasia indicates increased malignant potential.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 2 -->
+  <article class="card">
+    <div class="case-title">Case 2</div>
+    <div class="case-body">A 60-year-old man with long history of tobacco chewing and alcohol use has a painful ulcerated lesion on the floor of the mouth. Histology shows keratin pearls and invasive nests of malignant squamous cells.</div>
+    <div class="answer" data-answer>Answer: Oral squamous cell carcinoma — invasive keratinizing nests are classic; risk factors include tobacco and alcohol.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 3 -->
+  <article class="card">
+    <div class="case-title">Case 3</div>
+    <div class="case-body">A 5‑year‑old child presents with painful oral ulcers after fever. The lesions are vesicular and rupture easily, leaving shallow ulcers on the gingiva and lips.</div>
+    <div class="answer" data-answer>Answer: Primary herpetic stomatitis due to HSV‑1 — common in children; painful vesicles → shallow ulcers.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 4 -->
+  <article class="card">
+    <div class="case-title">Case 4</div>
+    <div class="case-body">A 45‑year‑old diabetic woman on broad‑spectrum antibiotics has white, soft plaques on tongue and buccal mucosa that are easily scraped off, leaving an erythematous base.</div>
+    <div class="answer" data-answer>Answer: Oral candidiasis (Candida albicans) — plaques removable by scraping with underlying erythema; risk factors: diabetes, antibiotics, immunosuppression.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 5 -->
+  <article class="card">
+    <div class="case-title">Case 5</div>
+    <div class="case-body">A middle‑aged woman has recurrent shallow, round oral ulcers with erythematous margins that flare with stress.</div>
+    <div class="answer" data-answer>Answer: Aphthous (canker) ulcers — recurrent, painful, non‑infectious; diagnosis clinical.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 6 -->
+  <article class="card">
+    <div class="case-title">Case 6</div>
+    <div class="case-body">A 70‑year‑old man has progressive dysphagia (solids → liquids). Barium swallow shows irregular narrowing in the mid‑esophagus. Biopsy demonstrates keratin pearls and intercellular bridges.</div>
+    <div class="answer" data-answer>Answer: Esophageal squamous cell carcinoma — mid‑esophageal location and keratin pearls strongly support SCC (risk: smoking, alcohol).</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 7 -->
+  <article class="card">
+    <div class="case-title">Case 7</div>
+    <div class="case-body">A 50‑year‑old obese man with chronic heartburn. Endoscopy reveals salmon‑colored mucosa in the lower esophagus; biopsy shows columnar epithelium with goblet cells.</div>
+    <div class="answer" data-answer>Answer: Barrett esophagus — squamous → columnar (intestinal) metaplasia due to chronic GERD; premalignant for adenocarcinoma.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 8 -->
+  <article class="card">
+    <div class="case-title">Case 8</div>
+    <div class="case-body">A patient with Barrett esophagus undergoes surveillance. Which malignancy is he most at risk for developing?</div>
+    <div class="answer" data-answer>Answer: Esophageal adenocarcinoma — arises from intestinal‑type columnar metaplasia in the distal esophagus.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 9 -->
+  <article class="card">
+    <div class="case-title">Case 9</div>
+    <div class="case-body">A 40‑year‑old with dysphagia and regurgitation of undigested food. Barium swallow shows an outpouching of mucosa through the muscular wall in the upper esophagus.</div>
+    <div class="answer" data-answer>Answer: Zenker diverticulum — a pharyngeal (false) diverticulum through Killian's triangle; presents with regurgitation and halitosis.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 10 -->
+  <article class="card">
+    <div class="case-title">Case 10</div>
+    <div class="case-body">A patient has nocturnal regurgitation, chest pain, and dysphagia. Manometry shows failure of LES relaxation and absent peristalsis. Barium swallow demonstrates a bird‑beak narrowing.</div>
+    <div class="answer" data-answer>Answer: Achalasia — due to loss of myenteric (Auerbach) plexus ganglion cells; causes aperistalsis and failure of LES relaxation (bird‑beak sign).</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 11 -->
+  <article class="card">
+    <div class="case-title">Case 11</div>
+    <div class="case-body">A chronic alcoholic has hematemesis after severe retching. Endoscopy shows longitudinal mucosal tears at the gastroesophageal junction.</div>
+    <div class="answer" data-answer>Answer: Mallory–Weiss tear — longitudinal mucosal lacerations at the GE junction caused by forceful vomiting/retching; may cause bleeding.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 12 -->
+  <article class="card">
+    <div class="case-title">Case 12</div>
+    <div class="case-body">A 45‑year‑old man with cirrhosis presents with massive hematemesis. Endoscopy shows dilated, tortuous veins in the lower esophagus.</div>
+    <div class="answer" data-answer>Answer: Bleeding esophageal varices due to portal hypertension — high mortality; treat urgently (resuscitation, endoscopic therapy).</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 13 -->
+  <article class="card">
+    <div class="case-title">Case 13</div>
+    <div class="case-body">A 60‑year‑old with dysphagia and weight loss. Endoscopy shows a distal esophageal mass. Biopsy reveals gland‑forming malignant cells with mucin.</div>
+    <div class="answer" data-answer>Answer: Esophageal adenocarcinoma — arises in the distal esophagus commonly from Barrett metaplasia (mucin‑secreting glandular cells).</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 14 -->
+  <article class="card">
+    <div class="case-title">Case 14</div>
+    <div class="case-body">A patient with severe burns develops hematemesis 3 days later. Endoscopy shows multiple gastric erosions and ulcers.</div>
+    <div class="answer" data-answer>Answer: Curling ulcers — stress‑related gastric/duodenal erosions associated with severe burns (ischemic mucosal injury).</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 15 -->
+  <article class="card">
+    <div class="case-title">Case 15</div>
+    <div class="case-body">A patient with intracranial trauma develops gastric bleeding. Which ulcer type is most likely?</div>
+    <div class="answer" data-answer>Answer: Cushing ulcer — associated with intracranial injury due to vagal hyperstimulation causing increased acid secretion and gastric ulceration.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 16 -->
+  <article class="card">
+    <div class="case-title">Case 16</div>
+    <div class="case-body">A 40‑year‑old with epigastric pain relieved by food. Duodenal bulb ulcer; H. pylori positive.</div>
+    <div class="answer" data-answer>Answer: Duodenal ulcer due to H. pylori — typically associated with increased acid secretion and responds to eradication therapy.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 17 -->
+  <article class="card">
+    <div class="case-title">Case 17</div>
+    <div class="case-body">A 50‑year‑old has epigastric pain worsened by meals. Endoscopy shows a small gastric ulcer on the lesser curvature.</div>
+    <div class="answer" data-answer>Answer: Likely NSAID‑related gastric ulcer — NSAIDs reduce prostaglandin protection leading to mucosal injury (pain may worsen with food).</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 18 -->
+  <article class="card">
+    <div class="case-title">Case 18</div>
+    <div class="case-body">Antral biopsy shows organisms along the surface epithelium and chronic inflammation with lymphoid follicles.</div>
+    <div class="answer" data-answer>Answer: Chronic H. pylori gastritis — organisms adhere to surface mucosa; lymphoid aggregates are common and may progress to MALT changes.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 19 -->
+  <article class="card">
+    <div class="case-title">Case 19</div>
+    <div class="case-body">Which part of the stomach is primarily affected in chronic H. pylori infection?</div>
+    <div class="answer" data-answer>Answer: Antrum — H. pylori preferentially colonizes the antral mucosa in many chronic gastritis patterns.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 20 -->
+  <article class="card">
+    <div class="case-title">Case 20</div>
+    <div class="case-body">A 45‑year‑old woman has macrocytic anemia and glossitis. Gastric biopsy shows fundic mucosal atrophy, lymphocytic infiltrate and loss of parietal cells.</div>
+    <div class="answer" data-answer>Answer: Autoimmune (atrophic) gastritis — immune destruction of parietal cells leads to intrinsic factor deficiency and pernicious anemia.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 21 -->
+  <article class="card">
+    <div class="case-title">Case 21</div>
+    <div class="case-body">Which gastric cell type is primarily targeted in autoimmune gastritis?</div>
+    <div class="answer" data-answer>Answer: Parietal cells — antibodies and T cell responses target parietal cells, reducing acid and intrinsic factor production.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 22 -->
+  <article class="card">
+    <div class="case-title">Case 22</div>
+    <div class="case-body">A 60‑year‑old man has weight loss and early satiety. Endoscopy shows a large ulcerated gastric body mass. Histology: signet‑ring cells and diffuse infiltration (linitis plastica).</div>
+    <div class="answer" data-answer>Answer: Diffuse‑type gastric adenocarcinoma — signet‑ring cells and thickened, rigid stomach wall (linitis plastica) are classic.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 23 -->
+  <article class="card">
+    <div class="case-title">Case 23</div>
+    <div class="case-body">Gastric biopsy shows glands with intestinal‑type architecture in a patient with chronic H. pylori and intestinal metaplasia.</div>
+    <div class="answer" data-answer>Answer: Intestinal‑type gastric adenocarcinoma — associated with chronic gastritis, intestinal metaplasia and H. pylori infection.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 24 -->
+  <article class="card">
+    <div class="case-title">Case 24</div>
+    <div class="case-body">A patient with H. pylori infection develops a gastric extranodal lymphoma. The tumor is derived from which cell lineage?</div>
+    <div class="answer" data-answer>Answer: B‑cells — MALT (marginal zone) lymphoma arises from B‑cells and is often H. pylori‑driven and sometimes regresses after eradication.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 25 -->
+  <article class="card">
+    <div class="case-title">Case 25</div>
+    <div class="case-body">Gastric tumor composed of spindle‑shaped cells and positive for c‑KIT (CD117) immunostaining.</div>
+    <div class="answer" data-answer>Answer: Gastrointestinal stromal tumor (GIST) — arises from interstitial cells of Cajal; c‑KIT positivity characteristic.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 26 -->
+  <article class="card">
+    <div class="case-title">Case 26</div>
+    <div class="case-body">A patient has multiple peptic ulcers and markedly elevated fasting gastrin levels.</div>
+    <div class="answer" data-answer>Answer: Zollinger–Ellison syndrome (gastrinoma) — excess gastrin → gastric acid hypersecretion → multiple/refractory peptic ulcers.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 27 -->
+  <article class="card">
+    <div class="case-title">Case 27</div>
+    <div class="case-body">A 35‑year‑old with chronic atrophic gastritis — which neoplasms is she at risk for?</div>
+    <div class="answer" data-answer>Answer: Both gastric adenocarcinoma and gastric carcinoid (ECL cell hyperplasia/neoplasia) — chronic atrophic gastritis predisposes to multiple neoplastic pathways.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 28 -->
+  <article class="card">
+    <div class="case-title">Case 28</div>
+    <div class="case-body">Antral biopsy reveals foveolar hyperplasia, corkscrew glands and lamina propria edema in a patient with bile reflux and NSAID exposure.</div>
+    <div class="answer" data-answer>Answer: Chemical (reactive) gastropathy — features reflect mucosal injury from bile/NSAIDs rather than H. pylori‑type inflammation.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 29 -->
+  <article class="card">
+    <div class="case-title">Case 29</div>
+    <div class="case-body">Long‑standing H. pylori chronic gastritis leads to intestinal metaplasia. Which mucosal cell change is typical?</div>
+    <div class="answer" data-answer>Answer: Appearance of goblet cells (intestinal‑type) replacing gastric foveolar epithelium — hallmark of intestinal metaplasia and premalignant change.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+  <!-- Case 30 -->
+  <article class="card">
+    <div class="case-title">Case 30</div>
+    <div class="case-body">A patient has markedly thickened gastric rugal folds, protein loss and hypoproteinemia. Biopsy shows foveolar hyperplasia.</div>
+    <div class="answer" data-answer>Answer: Ménétrier disease — hypertrophic gastropathy with mucous cell hyperplasia, protein‑losing enteropathy and enlarged rugae.</div>
+    <div class="actions"><button class="show-btn" aria-expanded="false">Show Answer</button></div>
+  </article>
+
+</main>
+
+<footer>
+  <div>Underlying: <strong>Prepared by Dr. Abdulwahid Hussein</strong></div>
+  <div style="font-size:12px;color:var(--muted);margin-top:6px">Tip: tap each <em>Show Answer</em> button to reveal the answer and brief explanation for that specific case.</div>
+</footer>
+
+  </div>  <script>
+    // Toggle answers per card
+    document.querySelectorAll('.card').forEach(card => {
+      const btn = card.querySelector('.show-btn');
+      const ans = card.querySelector('[data-answer]');
+      btn.addEventListener('click', () => {
+        const isHidden = getComputedStyle(ans).display === 'none';
+        if(isHidden){
+          ans.style.display = 'block';
+          btn.textContent = 'Hide Answer';
+          btn.setAttribute('aria-expanded','true');
+        } else {
+          ans.style.display = 'none';
+          btn.textContent = 'Show Answer';
+          btn.setAttribute('aria-expanded','false');
+        }
+        // smooth scroll so answer is visible on small screens
+        if(isHidden){
+          ans.scrollIntoView({behavior:'smooth',block:'center'});
+        }
+      });
+    });
+  </script></body>
+</html>
